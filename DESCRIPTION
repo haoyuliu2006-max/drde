@@ -1,0 +1,16 @@
+Package: wdbcPrediction
+Type: Package
+Title: Score Wisconsin Breast Cancer Teaching Data
+Version: 0.1.0
+Authors@R: person("Haoyu", "Liu", email = "369323314+haoyuliu2006-max@users.noreply.github.com",
+    role = c("aut", "cre"))
+Description: Uses ridge logistic regression to score rows of Wisconsin
+    Diagnostic Breast Cancer measurements. Includes a fitted teaching
+    model and an example input and output.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats
+URL: https://github.com/haoyuliu2006-max/drde
+BugReports: https://github.com/haoyuliu2006-max/drde/issues
+Config/roxygen2/version: 8.0.0
